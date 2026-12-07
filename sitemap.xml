@@ -3,7 +3,7 @@
   <!-- トップ -->
   <url>
     <loc>https://scia.jp/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -97,6 +97,13 @@
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <!-- メディア掲載・活動レポート -->
+  <url>
+    <loc>https://scia.jp/media/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <!-- 新着情報 -->
   <url>
