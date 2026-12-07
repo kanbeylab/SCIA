@@ -192,17 +192,73 @@ th { background: var(--mint-light); font-weight: 700; }
 .footer-nav a { color: rgba(255,255,255,0.75); }
 .footer-copy { font-size: 0.75rem; color: rgba(255,255,255,0.4); }
 </style>
+    <style>
+        /* ===== 共通ヘッダー（トップと同じメニュー） ===== */
+        .sh { position: sticky; top: 0; z-index: 100; padding: 0; margin: 0; background: rgba(255,255,255,0.96); backdrop-filter: blur(10px); border-bottom: 1px solid #eef2f1; font-family: 'Noto Sans JP', sans-serif; }
+        .sh * { box-sizing: border-box; }
+        .sh-inner { max-width: 1160px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; gap: 16px; min-height: 68px; }
+        .sh-logo { display: flex; align-items: center; gap: 10px; color: #1f2937; font-weight: 900; font-size: 16px; white-space: nowrap; text-decoration: none; line-height: 1.4; }
+        .sh-logo:hover { text-decoration: none; color: #1f2937; }
+        .sh-logo-s { display: inline-flex; width: 36px; height: 36px; border-radius: 8px; background: #5FAFA2; color: #fff; align-items: center; justify-content: center; font-weight: 900; font-size: 18px; flex-shrink: 0; }
+        .sh-logo-sub { font-weight: 500; font-size: 12px; color: #4b5563; margin-left: 8px; }
+        @media (max-width: 480px), (min-width: 1024px) and (max-width: 1199px) { .sh-logo-sub { display: none; } }
+        .sh-nav { display: none; align-items: center; gap: 14px; margin-left: auto; font-size: 14px; font-weight: 500; white-space: nowrap; }
+        @media (min-width: 1024px) { .sh-nav { display: flex; } }
+        .sh-nav a { color: #4b5563; text-decoration: none; }
+        .sh-nav a:hover { color: #3f8f83; text-decoration: none; }
+        .sh-nav a.sh-shindan { color: #5FAFA2; font-weight: 700; }
+        .sh-nav a.sh-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; background: #E27D6B; color: #fff; font-weight: 700; box-shadow: 0 4px 14px rgba(226,125,107,0.35); }
+        .sh-nav a.sh-cta:hover { background: #c96a58; color: #fff; }
+        .sh-burger { display: flex; flex-direction: column; gap: 5px; padding: 8px; margin-left: auto; cursor: pointer; border: none; background: none; }
+        @media (min-width: 1024px) { .sh-burger { display: none; } }
+        .sh-burger span { display: block; width: 24px; height: 2px; background: #1f2937; border-radius: 2px; transition: transform 0.3s, opacity 0.3s; }
+        .sh-burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .sh-burger.open span:nth-child(2) { opacity: 0; }
+        .sh-burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+        .sh-mobile { display: none; flex-direction: column; background: #fff; padding: 8px 16px 20px; border-top: 1px solid #eef2f1; box-shadow: 0 8px 32px rgba(0,0,0,0.08); }
+        .sh-mobile.open { display: flex; }
+        .sh-mobile a { padding: 14px 16px; font-size: 16px; font-weight: 500; color: #4b5563; border-radius: 12px; text-decoration: none; }
+        .sh-mobile a:hover { background: #E2F2EF; color: #3f8f83; text-decoration: none; }
+        .sh-mobile a.sh-m-shindan { color: #5FAFA2; font-weight: 700; }
+        .sh-mobile a.sh-m-cta { margin-top: 8px; background: #E27D6B; color: #fff; text-align: center; font-weight: 700; }
+        .sh-mobile a.sh-m-cta:hover { background: #c96a58; color: #fff; }
+        .sh-crumb { max-width: 1160px; margin: 0 auto; padding: 10px 24px 0; }
+    </style>
 </head>
 <body>
 
-<header class="header">
-  <div class="header-inner">
-    <a class="logo" href="https://scia.jp/"><span class="logo-s">S</span>SCIA</a>
-    <nav class="header-nav">
+<header class="sh" id="sh">
+  <div class="sh-inner">
+    <a href="https://scia.jp/" class="sh-logo">
+      <span class="sh-logo-s">S</span>
+      <span>SCIA<span class="sh-logo-sub">セカンドキャリア・インキュベーション協会</span></span>
+    </a>
+    <nav class="sh-nav">
+      <a href="https://scia.jp/#problem">名刺定年とは</a>
+      <a href="https://scia.jp/#program">プログラム</a>
+      <a href="https://scia.jp/#case">0期生の声</a>
+      <a href="https://scia.jp/#after">卒業後</a>
+      <a href="https://scia.jp/#team">協会について</a>
       <a href="https://scia.jp/column/">コラム</a>
-      <a href="https://scia.jp/scia-shindan.html">無料診断</a>
+      <a href="https://scia.jp/media/">メディア掲載</a>
+      <a href="https://scia.jp/scia-shindan.html" class="sh-shindan">無料診断</a>
+      <a href="https://scia.jp/first/" class="sh-cta">第1期生 募集中</a>
     </nav>
+    <button class="sh-burger" id="shBurger" onclick="shToggle()" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+  <nav class="sh-mobile" id="shMobile">
+    <a href="https://scia.jp/#problem" onclick="shClose()">名刺定年とは</a>
+    <a href="https://scia.jp/#program" onclick="shClose()">プログラム</a>
+    <a href="https://scia.jp/#case" onclick="shClose()">0期生の声</a>
+    <a href="https://scia.jp/#after" onclick="shClose()">卒業後</a>
+    <a href="https://scia.jp/#team" onclick="shClose()">協会について</a>
+    <a href="https://scia.jp/column/" onclick="shClose()">コラム</a>
+    <a href="https://scia.jp/media/" onclick="shClose()">メディア掲載</a>
+    <a href="https://scia.jp/scia-shindan.html" class="sh-m-shindan" onclick="shClose()">📊 無料診断「50代からの社会資本診断」</a>
+    <a href="https://scia.jp/first/" class="sh-m-cta" onclick="shClose()">第1期生 募集中 ｜ 募集内容を見る</a>
+  </nav>
 </header>
 
 <main class="container">
@@ -375,6 +431,10 @@ document.getElementById('year').textContent = new Date().getFullYear();
     toc.appendChild(li);
   });
 })();
+</script>
+<script>
+  function shToggle(){ document.getElementById('shBurger').classList.toggle('open'); document.getElementById('shMobile').classList.toggle('open'); }
+  function shClose(){ document.getElementById('shBurger').classList.remove('open'); document.getElementById('shMobile').classList.remove('open'); }
 </script>
 </body>
 </html>

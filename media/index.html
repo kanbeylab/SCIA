@@ -66,7 +66,8 @@
         .logo-s { background: var(--mint-dark); color: #fff; padding: 4px 9px; border-radius: 8px; font-size: 1rem; }
         .logo:hover .logo-s { background: var(--salmon-dark); }
         .logo-sub { font-size: 0.68rem; font-weight: 500; color: var(--g500); display: none; }
-        @media(min-width:640px){ .logo-sub { display: block; } }
+        @media(min-width:640px){ .logo-sub { display: block; white-space: nowrap; } }
+        @media(min-width:1024px) and (max-width:1199px){ .logo-sub { display: none; } }
         .nav-desktop { display: none; gap: 22px; align-items: center; }
         @media(min-width:1024px){ .nav-desktop { display: flex; } }
         .nav-desktop a { font-size: 0.88rem; font-weight: 500; color: var(--g600); transition: color 0.2s; white-space: nowrap; }
@@ -100,7 +101,8 @@
 
         /* ===== STATS ===== */
         .stats { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
-        .stat { flex: 1 1 200px; background: #fff; border: 1px solid var(--g200); border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 2px; }
+        .stat { flex: 1 1 180px; background: #fff; border: 1px solid var(--g200); border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 2px; }
+        a.stat:hover { border-color: var(--mint-dark); }
         .stat-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; color: var(--salmon-dark); }
         .stat-num { font-family: 'Noto Serif JP', serif; font-size: 2rem; font-weight: 900; color: var(--g800); line-height: 1.2; }
         .stat-num small { font-size: 1rem; font-weight: 700; margin-left: 4px; color: var(--g600); }
@@ -237,6 +239,11 @@
                 <div class="stat-num">39<small>名・満席</small></div>
                 <div class="stat-note">11/17「50代のキャリアを語る夜」満足度95%</div>
             </div>
+            <a href="https://scia.jp/zero/" class="stat">
+                <div class="stat-label">第0期</div>
+                <div class="stat-num">満席<small>で開講中</small></div>
+                <div class="stat-note">2026年9月開講・3名（満員御礼）→</div>
+            </a>
             <div class="stat">
                 <div class="stat-label">ランチタイムウェビナー</div>
                 <div class="stat-num">vol.8<small>まで開催</small></div>
