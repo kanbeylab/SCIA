@@ -66,15 +66,18 @@
         .logo-s { background: var(--mint-dark); color: #fff; padding: 4px 9px; border-radius: 8px; font-size: 1rem; }
         .logo:hover .logo-s { background: var(--salmon-dark); }
         .logo-sub { font-size: 0.68rem; font-weight: 500; color: var(--g500); display: none; }
-        @media(min-width:640px){ .logo-sub { display: block; } }
-        .nav-desktop { display: none; gap: 26px; align-items: center; }
-        @media(min-width:768px){ .nav-desktop { display: flex; } }
-        .nav-desktop a { font-size: 0.88rem; font-weight: 500; color: var(--g600); transition: color 0.2s; }
+        @media(min-width:640px){ .logo-sub { display: block; white-space: nowrap; } }
+        @media(min-width:1024px) and (max-width:1199px){ .logo-sub { display: none; } }
+        .nav-desktop { display: none; gap: 22px; align-items: center; }
+        @media(min-width:1024px){ .nav-desktop { display: flex; } }
+        .nav-desktop a { font-size: 0.88rem; font-weight: 500; color: var(--g600); transition: color 0.2s; white-space: nowrap; }
+        .nav-shindan { color: var(--mint-dark) !important; font-weight: 700 !important; }
+        .m-shindan { color: var(--mint-dark) !important; font-weight: 700 !important; }
         .nav-desktop a:hover { color: var(--mint-dark); }
         .nav-cta { background: var(--salmon-dark) !important; color: #fff !important; padding: 10px 22px; border-radius: 999px; font-weight: 700 !important; font-size: 0.88rem !important; box-shadow: 0 4px 14px rgba(226,125,107,0.35); transition: background 0.2s, transform 0.2s; }
         .nav-cta:hover { background: #c96a58 !important; transform: translateY(-1px); }
         .hamburger { display: flex; flex-direction: column; gap: 5px; padding: 6px; cursor: pointer; }
-        @media(min-width:768px){ .hamburger { display: none; } }
+        @media(min-width:1024px){ .hamburger { display: none; } }
         .hamburger span { display: block; width: 24px; height: 2px; background: var(--g800); border-radius: 2px; transition: transform 0.3s, opacity 0.3s; }
         .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
         .hamburger.open span:nth-child(2) { opacity: 0; }
@@ -144,24 +147,30 @@
                 <span class="logo-sub">セカンドキャリア・インキュベーション協会</span>
             </a>
             <nav class="nav-desktop">
-                <a href="https://scia.jp/#vision">ビジョン</a>
+                <a href="https://scia.jp/#problem">名刺定年とは</a>
                 <a href="https://scia.jp/#program">プログラム</a>
-                <a href="https://scia.jp/#team">チーム</a>
+                <a href="https://scia.jp/#case">0期生の声</a>
+                <a href="https://scia.jp/#after">卒業後</a>
+                <a href="https://scia.jp/#team">協会について</a>
                 <a href="https://scia.jp/column/">コラム</a>
-                <a href="https://scia.jp/scia-shindan.html" style="font-weight:700;color:var(--mint-dark);background:var(--mint-light);padding:8px 16px;border-radius:999px;">📊 無料診断</a>
-                <a href="https://scia.jp/zero/" class="nav-cta">第0期生 満員御礼</a>
+                <a href="https://scia.jp/media/">メディア掲載</a>
+                <a href="https://scia.jp/scia-shindan.html" class="nav-shindan">無料診断</a>
+                <a href="https://scia.jp/first/" class="nav-cta">第1期生 募集中</a>
             </nav>
             <div class="hamburger" id="hamburger" onclick="toggleMenu()">
                 <span></span><span></span><span></span>
             </div>
         </div>
         <nav class="nav-mobile" id="navMobile">
-            <a href="https://scia.jp/#vision" onclick="closeMenu()">ビジョン</a>
+            <a href="https://scia.jp/#problem" onclick="closeMenu()">名刺定年とは</a>
             <a href="https://scia.jp/#program" onclick="closeMenu()">プログラム</a>
-            <a href="https://scia.jp/#team" onclick="closeMenu()">チーム</a>
+            <a href="https://scia.jp/#case" onclick="closeMenu()">0期生の声</a>
+            <a href="https://scia.jp/#after" onclick="closeMenu()">卒業後</a>
+            <a href="https://scia.jp/#team" onclick="closeMenu()">協会について</a>
             <a href="https://scia.jp/column/" onclick="closeMenu()">コラム</a>
-            <a href="https://scia.jp/scia-shindan.html" onclick="closeMenu()" style="margin-top:8px;display:block;padding:14px 16px;font-size:1rem;font-weight:700;color:var(--mint-dark);border-radius:12px;background:var(--mint-light);">📊 無料診断：信頼される50代プロフィール度診断</a>
-            <a href="https://scia.jp/zero/" class="mobile-cta" onclick="closeMenu()">第0期生 満員御礼</a>
+            <a href="https://scia.jp/media/" onclick="closeMenu()">メディア掲載</a>
+            <a href="https://scia.jp/scia-shindan.html" class="m-shindan" onclick="closeMenu()">📊 無料診断「50代からの社会資本診断」</a>
+            <a href="https://scia.jp/first/" class="mobile-cta" onclick="closeMenu()">第1期生 募集中 ｜ 募集内容を見る</a>
         </nav>
     </div>
 </header>

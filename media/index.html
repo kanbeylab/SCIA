@@ -66,7 +66,8 @@
         .logo-s { background: var(--mint-dark); color: #fff; padding: 4px 9px; border-radius: 8px; font-size: 1rem; }
         .logo:hover .logo-s { background: var(--salmon-dark); }
         .logo-sub { font-size: 0.68rem; font-weight: 500; color: var(--g500); display: none; }
-        @media(min-width:640px){ .logo-sub { display: block; } }
+        @media(min-width:640px){ .logo-sub { display: block; white-space: nowrap; } }
+        @media(min-width:1024px) and (max-width:1199px){ .logo-sub { display: none; } }
         .nav-desktop { display: none; gap: 22px; align-items: center; }
         @media(min-width:1024px){ .nav-desktop { display: flex; } }
         .nav-desktop a { font-size: 0.88rem; font-weight: 500; color: var(--g600); transition: color 0.2s; white-space: nowrap; }
