@@ -68,7 +68,7 @@
         .logo:hover .logo-s { background: var(--salmon-dark); }
         .logo-sub { font-size: 0.68rem; font-weight: 500; color: var(--g500); display: none; }
         @media(min-width:640px){ .logo-sub { display: block; white-space: nowrap; } }
-        @media(min-width:1024px) and (max-width:1199px){ .logo-sub { display: none; } }
+        @media(min-width:1024px){ .logo-sub { display: none; } }
         .nav-desktop { display: none; gap: 22px; align-items: center; }
         @media(min-width:1024px){ .nav-desktop { display: flex; } }
         .nav-desktop a { font-size: 0.88rem; font-weight: 500; color: var(--g600); transition: color 0.2s; white-space: nowrap; }
@@ -163,6 +163,9 @@
         .notice a { color: var(--mint-dark); font-weight: 700; }
         .notice a:hover { text-decoration: underline; }
     </style>
+    <link rel="icon" href="https://scia.jp/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://scia.jp/favicon-32.png">
+    <link rel="apple-touch-icon" href="https://scia.jp/apple-touch-icon.png">
 </head>
 <body>
 
@@ -171,8 +174,7 @@
     <div class="container">
         <div class="header-inner">
             <a href="https://scia.jp/" class="logo">
-                <span class="logo-s">S</span>
-                SCIA
+                <img src="https://scia.jp/image/logo-mark.png" alt="SCIA" width="66" height="44" style="height: 44px; width: auto; display: block; margin: 0; border-radius: 0; box-shadow: none" decoding="async">
                 <span class="logo-sub">セカンドキャリア・インキュベーション協会</span>
             </a>
             <nav class="nav-desktop">
