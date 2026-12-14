@@ -431,6 +431,10 @@
   }
   .line-alt:hover{color:#fff;}
 
+  .peatix-follow{margin:0 0 16px;padding:18px 20px;border:1.5px solid var(--line);border-radius:16px;background:#fff;text-align:center;}
+  .peatix-follow p{margin:0 0 10px;font-size:14.5px;line-height:1.7;color:var(--ink-soft);}
+  .peatix-follow a{display:inline-block;padding:10px 22px;border:1.5px solid var(--teal);border-radius:999px;color:var(--teal-deep);font-weight:700;font-size:15px;text-decoration:none;}
+  .peatix-follow a:hover{background:var(--teal);color:#fff;}
   .restart{margin:8px 0 40px;text-align:center;}
   .restart button{
     background:none;border:none;color:var(--ink-soft);font-family:inherit;font-size:14px;
@@ -550,7 +554,7 @@
       <div class="lbl">▶ 最初の一手</div>
       <div class="txt" id="rFirst"></div>
       <span class="phase-chip" id="rPhase"></span>
-      <p class="phase-note">いまのあなたの信用と認知には、会社の看板から借りている分（<b>みなし信用</b>）が混ざっています。SCIAの3ヶ月プログラムは、看板を外した状態で信用を組み直し（Hatch）、看板なしで認知を作り直し（Network）、それを機会に変える（Design）という順で進みます。どの段階から入っても、看板を外す作業は全員が通ります。</p>
+      <p class="phase-note">いまのあなたの信用と認知には、会社の看板から借りている分（<b>みなし信用</b>）が混ざっています。SCIAの4か月プログラムは、看板を外した状態で信用を組み直し（Hatch）、看板なしで認知を作り直し（Network）、それを機会に変える（Design）という順で進みます。どの段階から入っても、看板を外す作業は全員が通ります。</p>
     </div>
 
     <div class="cta-box">
@@ -577,6 +581,11 @@
 
       <p class="fine" id="ctaFine">ご登録のアドレス宛に詳細PDFと今後のご案内をお送りします。配信はいつでも解除できます。</p>
       <a class="line-alt" id="lineAlt" href="#" target="_blank" rel="noopener" style="display:none;">LINEで受け取る方はこちら</a>
+    </div>
+
+    <div class="peatix-follow">
+      <p>募集開始やウェビナーのお知らせは、PeatixでSCIAをフォローすると最初に届きます。登録は無料です。</p>
+      <a href="https://scia.peatix.com/" target="_blank" rel="noopener noreferrer">Peatixでフォローする <span class="arw">→</span></a>
     </div>
 
     <div class="restart">
@@ -807,7 +816,7 @@ function determineType(){
 function ctaFor(type){
   return {
     title:"あなたの結果をまとめた<br>詳細ガイドPDFをお送りします",
-    body:"信用×認知の見立てに加え、書き込み式のワーク、伝え方の書き換え例、最初の7日間のステップ、3ヶ月プログラムの全体像まで。読んで終わりではなく、使える一冊です。"
+    body:"信用×認知の見立てに加え、書き込み式のワーク、伝え方の書き換え例、最初の7日間のステップ、4か月プログラムの全体像まで。読んで終わりではなく、使える一冊です。"
   };
 }
 /* メールアドレスの簡易バリデーション */

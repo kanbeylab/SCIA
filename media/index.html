@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="ja">
+<!--
+  【表示の切り替え】data-phase に tv-done を入れると、NHK放送の「テレビ」欄と、数値カードの「NHKで紹介（2027年1月）」が表示されます。
+  例）data-phase="tv-done"　（トップページ index.html の data-phase と合わせて切り替えてください）
+-->
+<html lang="ja" data-phase="">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5QRPEYJJ65"></script>
@@ -100,6 +104,7 @@
         .page-hero p { color: var(--g600); font-size: 0.95rem; margin-top: 14px; max-width: 720px; }
 
         /* ===== STATS ===== */
+        html:not([data-phase~="tv-done"]) .ph-tv-done { display: none !important; }
         .stats { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
         .stat { flex: 1 1 180px; background: #fff; border: 1px solid var(--g200); border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 2px; }
         a.stat:hover { border-color: var(--mint-dark); }
@@ -231,15 +236,21 @@
         <h1><span class="bar"></span>メディア掲載・活動レポート</h1>
         <p>セカンドキャリア・インキュベーション協会（SCIA）のプレスリリースが掲載されたニュースサイトと、イベント・ランチタイムウェビナーのレポート・動画をまとめています。</p>
         <div class="stats">
+            <a href="https://scia.jp/meishi-teinen/" class="stat">
+                <div class="stat-label">独自調査</div>
+                <div class="stat-num">300<small>人</small></div>
+                <div class="stat-note">管理職300人に聞いた「名刺定年」調査（2026）</div>
+            </a>
             <div class="stat">
-                <div class="stat-label">メディア掲載</div>
+                <div class="stat-label">メディア</div>
                 <div class="stat-num">72<small>媒体</small></div>
-                <div class="stat-note">プレスリリース3本の合計（PR TIMES提携メディア）</div>
+                <div class="stat-note">ニュースサイト掲載</div>
+                <div class="stat-note ph-tv-done" style="font-weight: 700; color: var(--mint-dark)">NHKで紹介（2027年1月）</div>
             </div>
-            <div class="stat">
-                <div class="stat-label">イベント</div>
-                <div class="stat-num">39<small>名・満席</small></div>
-                <div class="stat-note">11/17「50代のキャリアを語る夜」満足度95%</div>
+            <div class="stat" style="flex: 2 1 320px">
+                <div class="stat-label">参加者の声</div>
+                <p style="font-size: 0.92rem; line-height: 1.8; color: var(--g800); margin: 4px 0">「『キャリアを自分のもの』としていくために悩み、奮闘している方々がとても沢山いらっしゃる事が分かり、共感と共に勇気をいただきました。」（60代）</p>
+                <div class="stat-note">2026年11月 参加者アンケートより</div>
             </div>
             <a href="https://scia.jp/zero/" class="stat">
                 <div class="stat-label">第0期</div>
@@ -295,6 +306,12 @@
         <div class="sec-label">MEDIA COVERAGE</div>
         <h2 class="sec-title">メディア掲載</h2>
         <p class="sec-lead">株式会社勘兵衛がPR TIMESで配信したSCIAのプレスリリースは、提携ニュースサイト合計72媒体に掲載されました。掲載記事は各リンクからご覧いただけます。</p>
+        <!-- 【B】テレビ欄（data-phase に tv-done で表示） -->
+        <div class="ph-tv-done release" id="tv" style="padding: 18px 22px">
+            <div class="report-meta"><span class="report-label">テレビ</span><span>2027.01.13</span></div>
+            <div class="report-title" style="margin-top: 6px">NHK「首都圏ネットワーク」シリーズ「大転職時代」</div>
+            <p style="margin-top: 6px; color: var(--g600); font-size: 0.92rem">50代・60代が会社の外で立ち止まっている現状と、当協会の取り組みが紹介されました。</p>
+        </div>
         <details class="release" open id="release-3">
             <summary>
                 <span class="release-date">2026.11.05 配信</span>
