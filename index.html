@@ -1,5 +1,17 @@
 <!DOCTYPE html>
-<html lang="ja">
+<!--
+  【表示の切り替え（1月の告知）】下の data-phase に、表示したいものを半角スペース区切りで書きます。空のときは何も出ません。
+    tv-pre       … 放送前の帯（1/13 NHK放送予定）
+    tv-post      … 放送後の帯（ご覧になった方へ）
+    seminar      … 1/26セミナーの案内カード（帯の下と「最初の一歩」）＋「最初の一歩」の並び替え
+    tv-done      … 放送済みのメディア表記（活動・メディア掲載の冒頭文、数値カード②の「NHKで紹介」）
+    seminar-done … 1/26以降のお礼の帯
+  例）放送前〜1/12：data-phase="tv-pre seminar"
+      1/13〜1/26  ：data-phase="tv-post seminar tv-done"
+      1/27〜      ：data-phase="seminar-done tv-done"
+  /media/index.html にも同じ data-phase があります（そちらは tv-done のみ使用）。
+-->
+<html lang="ja" data-phase="">
 <head>
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5QRPEYJJ65"></script>
@@ -122,6 +134,14 @@
             --salmon: #E27D6B; --salmon-soft: #F4A698; --salmon-light: #FDECE9;
             --ink: #333333; --g800: #1f2937; --g600: #4b5563; --g500: #6b7280; --g200: #e5e7eb;
         }
+        /* 表示の切り替え（data-phase）。該当しないものを隠す */
+        html:not([data-phase~="tv-pre"]) .ph-tv-pre,
+        html:not([data-phase~="tv-post"]) .ph-tv-post,
+        html:not([data-phase~="seminar"]) .ph-seminar,
+        html:not([data-phase~="tv-done"]) .ph-tv-done,
+        html:not([data-phase~="seminar-done"]) .ph-seminar-done,
+        html[data-phase~="seminar"] .ph-not-seminar,
+        html[data-phase~="tv-done"] .ph-not-tv-done { display: none !important; }
         html { scroll-behavior: smooth; scroll-padding-top: 84px; }
         body { margin: 0; background: #ffffff; color: var(--ink); font-family: 'Noto Sans JP', sans-serif; line-height: 1.85; font-size: 16px; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
         img { max-width: 100%; display: block; }
@@ -227,6 +247,30 @@
 </head>
 <body>
 
+<!-- 【B】告知の帯（data-phase で表示。ファイル冒頭の説明を参照） -->
+<div class="ph-tv-pre" style="background: #FDECE9; border-bottom: 1px solid #F4A698; padding: 14px 20px">
+  <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #1f2937">
+    <p style="font-weight: 700">1月13日（水）、NHK「首都圏ネットワーク」のシリーズ「大転職時代」で、当協会の取り組みが紹介される予定です。</p>
+    <p style="font-size: 14px; color: #4b5563">次回のお知らせはPeatixでお届けします（<a href="https://scia.peatix.com/" target="_blank" rel="noopener noreferrer">https://scia.peatix.com/</a>）</p>
+  </div>
+</div>
+<div class="ph-tv-post" style="background: #FDECE9; border-bottom: 1px solid #F4A698; padding: 14px 20px">
+  <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #1f2937">
+    <p style="font-weight: 900; font-size: 17px">NHK「首都圏ネットワーク」をご覧になった方へ</p>
+    <p>ご覧いただきありがとうございます。まずは1月26日（火）夜の無料オンラインセミナーで、協会の考え方を1時間でお聞きいただけます。</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px 12px">
+      <a href="https://forms.cloud.microsoft/r/vZ6Bnb5uDa" target="_blank" rel="noopener noreferrer" class="btn btn-salmon">無料セミナーに申し込む</a>
+      <a href="https://scia.jp/scia-shindan.html" class="btn btn-outline">3分の無料診断を試す</a>
+      <a href="https://docs.google.com/forms/d/1S3_cm2s7mpyWUhbETMOXB0mFviy6YMdmMqwpA9AST_c/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-outline">個別相談を申し込む</a>
+    </div>
+    <p style="font-size: 14px; color: #4b5563">次回のお知らせはPeatixでお届けします（<a href="https://scia.peatix.com/" target="_blank" rel="noopener noreferrer">https://scia.peatix.com/</a>）</p>
+  </div>
+</div>
+<div class="ph-seminar-done" style="background: #FDECE9; border-bottom: 1px solid #F4A698; padding: 14px 20px">
+  <div style="max-width: 1120px; margin: 0 auto; font-size: 15px; color: #1f2937">
+    <p>1月26日のセミナーにご参加いただいた皆さま、ありがとうございました。次回のウェビナーや第1期のご案内は、<a href="https://scia.peatix.com/" target="_blank" rel="noopener noreferrer" style="font-weight: 700">Peatixでフォロー</a>いただくと最初に届きます。</p>
+  </div>
+</div>
 <!-- ヘッダー -->
 <header class="header" id="top">
   <div class="header-inner">
@@ -262,6 +306,30 @@
   </nav>
 </header>
 
+<!-- 【B】1/26セミナー案内カード（data-phase に seminar で表示） -->
+<div class="ph-seminar" style="background: #fff5f3; padding: 24px 20px">
+  <div style="max-width: 860px; margin: 0 auto">
+    <div class="ph-seminar card-lg" style="background: #ffffff; border: 2px solid #E27D6B; border-radius: 24px; padding: 28px 32px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 8px 32px rgba(226,125,107,0.12)">
+      <div style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; color: #E27D6B">無料オンラインセミナー｜1月26日（火）19:30〜20:30</div>
+      <div style="font-family: 'Noto Serif JP', serif; font-size: clamp(20px, 3vw, 24px); font-weight: 900; line-height: 1.5; color: #1f2937">管理職300人調査から見えた<br>50代の「社外接点」とこれからの働き方</div>
+      <p style="font-size: 16px; color: #4b5563">会社名と役職を使わずに、自己紹介ができますか。30年の経験を、会社の名前がなくても伝わる言葉にするヒントを、代表の小口が1時間でお話しします。</p>
+      <ul style="margin: 0; padding-left: 1.3em; font-size: 15px; color: #4b5563">
+        <li>参加無料、Zoomで開催</li>
+        <li>お申込みの方全員に、後日録画をお送りします</li>
+        <li>申込締切：1月26日（火）12:00</li>
+        <li>共催：株式会社よりそる</li>
+        <li>最後に第1期講座のご紹介を少しだけいたします。お申込みは任意です</li>
+      </ul>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 4px">
+        <a href="https://forms.cloud.microsoft/r/vZ6Bnb5uDa" target="_blank" rel="noopener noreferrer" class="btn btn-salmon">無料セミナーに申し込む</a>
+      </div>
+      <a href="/seminar/0126-annai.pdf" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 700">案内資料（PDF）</a>
+      <p style="font-size: 13px; color: #4b5563">※申込フォームの「最初にどちらでお知りになりましたか」は、放送をご覧になった方は「テレビ・新聞などの報道」を、それ以外の方は「SCIAのホームページ」をお選びください。</p>
+      <p style="font-size: 14px; color: #4b5563">次回のお知らせはPeatixでお届けします（<a href="https://scia.peatix.com/" target="_blank" rel="noopener noreferrer">https://scia.peatix.com/</a>）</p>
+    </div>
+  </div>
+</div>
+
 <!-- ヒーロー -->
 <section class="hero">
   <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
@@ -282,6 +350,16 @@
         <img src="/image/image1.png" alt="セカンドキャリア・インキュベーション協会（SCIA）">
       </div>
     </div>
+  </div>
+</section>
+
+<!-- SCIAとは -->
+<section class="sec-sm" id="about" style="background: #ffffff">
+  <div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px">
+    <h2 style="font-family: 'Noto Serif JP', serif; font-size: clamp(22px, 3.2vw, 28px); line-height: 1.5; font-weight: 900; color: #1f2937">セカンドキャリア・インキュベーション協会（SCIA）とは</h2>
+    <p style="color: #4b5563">50代を中心に、会社でキャリアを重ねてきた方が、30年分の経験を「会社の名前がなくても伝わる言葉」に変えるための場です。</p>
+    <p style="color: #4b5563">名刺なしで自分を説明できる言葉をつくり、それを発信し続ける場所と手順を、仲間と一緒に身につけます。今の会社に勤めたままでも参加できます。</p>
+    <p style="color: #4b5563">無料の診断・ウェビナー・個別相談から始められ、4か月のライブコース（第1期は2027年3月開講予定・6名）につながっています。</p>
   </div>
 </section>
 
@@ -360,6 +438,7 @@
       <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #E27D6B">調査レポート 2026</div>
       <div style="font-family: 'Noto Serif JP', serif; font-size: 24px; font-weight: 900; line-height: 1.4; color: #1f2937">会社を離れても続く仕事の関係は、20人のうち2人（中央値）</div>
       <div style="font-size: 15px; color: #4b5563">45〜59歳の管理職300人に聞いた「名刺定年」実態調査</div>
+      <div style="font-size: 13px; color: #4b5563">名刺定年：役職定年や退職で会社の名刺を返したとき、それまでのつながりや信頼が一緒に途切れてしまうこと。</div>
       <div style="font-size: 13px; color: #4b5563">SCIA調べ（調査実施機関：株式会社ネオマーケティング、2026年9月）</div>
     </div>
     <a href="https://scia.jp/meishi-teinen/" class="btn btn-mint">調査レポートを無料で受け取る →</a>
@@ -552,19 +631,10 @@
       <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
         <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.15em; color: #E27D6B">ACTIVITY &amp; MEDIA</div>
         <h2 style="font-family: 'Noto Serif JP', serif; font-size: clamp(27px, 4vw, 34px); line-height: 1.4; font-weight: 900; color: #1f2937">活動・メディア掲載</h2>
+        <p class="ph-tv-done" style="color: #1f2937; font-weight: 700">2027年1月13日、NHK「首都圏ネットワーク」のシリーズ「大転職時代」で、当協会の取り組みが紹介されました。</p>
         <p style="color: #4b5563">「名刺定年」調査のプレスリリースは、東洋経済オンライン、PRESIDENT Online、朝日新聞デジタル＆、毎日新聞デジタル、産経ニュース、FNNプライムオンライン、TBS NEWS DIG などに掲載されました。</p>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 12px">
-        <div style="flex: 1 1 150px; background: #ffffff; border-radius: 16px; padding: 14px 22px; display: flex; flex-direction: column; gap: 2px">
-          <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E27D6B">メディア掲載</div>
-          <div style="font-family: 'Noto Serif JP', serif; font-size: 28px; font-weight: 900; line-height: 1.2; color: #1f2937">72<span style="font-size: 14px; font-weight: 700; color: #4b5563; margin-left: 4px">媒体</span></div>
-          <div style="font-size: 12px; color: #6b7280">プレスリリース3本の合計</div>
-        </div>
-        <div style="flex: 1 1 150px; background: #ffffff; border-radius: 16px; padding: 14px 22px; display: flex; flex-direction: column; gap: 2px">
-          <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E27D6B">11/17 イベント</div>
-          <div style="font-family: 'Noto Serif JP', serif; font-size: 28px; font-weight: 900; line-height: 1.2; color: #1f2937">39<span style="font-size: 14px; font-weight: 700; color: #4b5563; margin-left: 4px">名・満席</span></div>
-          <div style="font-size: 12px; color: #6b7280">参加者の95%が「満足」以上</div>
-        </div>
         <a href="https://scia.jp/zero/" class="res-card" style="flex: 1 1 150px; background: #ffffff; border-radius: 16px; padding: 14px 22px; display: flex; flex-direction: column; gap: 2px">
           <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E27D6B">第0期</div>
           <div style="font-family: 'Noto Serif JP', serif; font-size: 28px; font-weight: 900; line-height: 1.2; color: #1f2937">満席<span style="font-size: 14px; font-weight: 700; color: #4b5563; margin-left: 4px">で開講中</span></div>
@@ -572,11 +642,28 @@
         </a>
       </div>
     </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px">
+      <a href="https://scia.jp/meishi-teinen/" class="res-card" style="flex: 1 1 220px; background: #ffffff; border-radius: 16px; padding: 16px 22px; display: flex; flex-direction: column; gap: 4px">
+        <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E27D6B">独自調査</div>
+        <div style="font-family: 'Noto Serif JP', serif; font-size: 28px; font-weight: 900; line-height: 1.2; color: #1f2937">300<span style="font-size: 14px; font-weight: 700; color: #4b5563; margin-left: 4px">人</span></div>
+        <div style="font-size: 13px; color: #4b5563">管理職300人に聞いた「名刺定年」調査（2026）</div>
+      </a>
+      <a href="https://scia.jp/media/#press" class="res-card" style="flex: 1 1 220px; background: #ffffff; border-radius: 16px; padding: 16px 22px; display: flex; flex-direction: column; gap: 4px">
+        <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E27D6B">メディア</div>
+        <div style="font-family: 'Noto Serif JP', serif; font-size: 28px; font-weight: 900; line-height: 1.2; color: #1f2937">72<span style="font-size: 14px; font-weight: 700; color: #4b5563; margin-left: 4px">媒体</span></div>
+        <div style="font-size: 13px; color: #4b5563">ニュースサイト掲載</div>
+        <div class="ph-tv-done" style="font-size: 13px; font-weight: 700; color: #3f8f83">NHKで紹介（2027年1月）</div>
+      </a>
+      <div style="flex: 2 1 340px; background: #ffffff; border-radius: 16px; padding: 16px 22px; display: flex; flex-direction: column; gap: 4px">
+        <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E27D6B">参加者の声</div>
+        <p style="font-size: 15px; line-height: 1.8; color: #1f2937">「『キャリアを自分のもの』としていくために悩み、奮闘している方々がとても沢山いらっしゃる事が分かり、共感と共に勇気をいただきました。」（60代）</p>
+        <div style="font-size: 12px; color: #6b7280">2026年11月 参加者アンケートより</div>
+      </div>
+    </div>
     <div style="display: flex; flex-wrap: wrap; gap: 16px">
       <a href="https://note.com/kanbei1868/n/n9d4c5344c9be" target="_blank" rel="noopener noreferrer" class="res-card" style="flex: 1 1 300px; background: #ffffff; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.05)">
         <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #E27D6B">イベントレポート ｜ 2026.11.17</div>
-        <div style="font-size: 17px; font-weight: 900; color: #1f2937">「50代のキャリアを語る夜」を開催しました</div>
-        <p style="font-size: 15px; color: #4b5563">東京・大塚で39名が来場し満席。「名刺定年」調査の報告、特別顧問・松本淳のLinkedIn講演、第0期生3名の体験談と交流会の様子をまとめました。</p>
+        <p style="font-size: 15px; color: #1f2937">2026.11.17 東京・大塚で「50代のキャリアを語る夜」を開催しました（満席）。</p>
         <div style="font-size: 15px; font-weight: 700; color: #5FAFA2; margin-top: auto">レポートを読む（note）→</div>
       </a>
       <a href="https://scia.jp/media/#reports" class="res-card" style="flex: 1 1 300px; background: #ffffff; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.05)">
@@ -792,7 +879,7 @@
       <h2 style="font-family: 'Noto Serif JP', serif; font-size: clamp(27px, 4vw, 34px); line-height: 1.4; font-weight: 900; color: #1f2937">最初の一歩は、小さくていい。</h2>
       <p style="color: #4b5563">立派な計画はいりません。いきなり申し込む必要もありません。「気になる。でも重い」を「それなら始められる」に変える入り口を、三つ用意しました。どれも無料で、途中でやめても大丈夫です。</p>
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+    <div class="ph-not-seminar" style="display: flex; flex-wrap: wrap; gap: 16px">
       <a href="https://scia.jp/scia-shindan.html" class="step-card" style="flex: 1 1 280px; background: #E2F2EF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
         <span style="display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: #5FAFA2; color: #ffffff; align-items: center; justify-content: center; font-weight: 900">1</span>
         <div style="font-size: 18px; font-weight: 900; color: #1f2937">社会資本診断を受ける</div>
@@ -802,6 +889,38 @@
         <span style="display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: #5FAFA2; color: #ffffff; align-items: center; justify-content: center; font-weight: 900">2</span>
         <div style="font-size: 18px; font-weight: 900; color: #1f2937">ランチタイムウェビナーに参加する</div>
         <p style="font-size: 15px; color: #4b5563">実践者の話を聞き、経験が伝わる形になる過程を知る。</p>
+      </a>
+      <a href="https://docs.google.com/forms/d/1S3_cm2s7mpyWUhbETMOXB0mFviy6YMdmMqwpA9AST_c/viewform" target="_blank" rel="noopener noreferrer" class="step-card" style="flex: 1 1 280px; background: #E2F2EF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+        <span style="display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: #5FAFA2; color: #ffffff; align-items: center; justify-content: center; font-weight: 900">3</span>
+        <div style="font-size: 18px; font-weight: 900; color: #1f2937">オンライン個別相談で話してみる</div>
+        <p style="font-size: 15px; color: #4b5563">いきなり申込ではなく、まず話す。自分の経験のどこから始めるかを一緒に整理します。第1期のご案内は、個別相談のうえで決めさせていただきます。</p>
+      </a>
+    </div>
+    <!-- 【B】1/26セミナー期間中の並び（data-phase に seminar を入れると、上の並びと入れ替わる） -->
+    <div class="ph-seminar" style="display: flex; flex-wrap: wrap; gap: 16px">
+      <div class="card-lg" style="background: #ffffff; border: 2px solid #E27D6B; border-radius: 24px; padding: 28px 32px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 8px 32px rgba(226,125,107,0.12); flex: 1 1 100%">
+      <span style="display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: #5FAFA2; color: #ffffff; align-items: center; justify-content: center; font-weight: 900">1</span>
+      <div style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; color: #E27D6B">無料オンラインセミナー｜1月26日（火）19:30〜20:30</div>
+      <div style="font-family: 'Noto Serif JP', serif; font-size: clamp(20px, 3vw, 24px); font-weight: 900; line-height: 1.5; color: #1f2937">管理職300人調査から見えた<br>50代の「社外接点」とこれからの働き方</div>
+      <p style="font-size: 16px; color: #4b5563">会社名と役職を使わずに、自己紹介ができますか。30年の経験を、会社の名前がなくても伝わる言葉にするヒントを、代表の小口が1時間でお話しします。</p>
+      <ul style="margin: 0; padding-left: 1.3em; font-size: 15px; color: #4b5563">
+        <li>参加無料、Zoomで開催</li>
+        <li>お申込みの方全員に、後日録画をお送りします</li>
+        <li>申込締切：1月26日（火）12:00</li>
+        <li>共催：株式会社よりそる</li>
+        <li>最後に第1期講座のご紹介を少しだけいたします。お申込みは任意です</li>
+      </ul>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 4px">
+        <a href="https://forms.cloud.microsoft/r/vZ6Bnb5uDa" target="_blank" rel="noopener noreferrer" class="btn btn-salmon">無料セミナーに申し込む</a>
+      </div>
+      <a href="/seminar/0126-annai.pdf" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 700">案内資料（PDF）</a>
+      <p style="font-size: 13px; color: #4b5563">※申込フォームの「最初にどちらでお知りになりましたか」は、放送をご覧になった方は「テレビ・新聞などの報道」を、それ以外の方は「SCIAのホームページ」をお選びください。</p>
+      <p style="font-size: 14px; color: #4b5563">次回のお知らせはPeatixでお届けします（<a href="https://scia.peatix.com/" target="_blank" rel="noopener noreferrer">https://scia.peatix.com/</a>）</p>
+    </div>
+      <a href="https://scia.jp/scia-shindan.html" class="step-card" style="flex: 1 1 280px; background: #E2F2EF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+        <span style="display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: #5FAFA2; color: #ffffff; align-items: center; justify-content: center; font-weight: 900">2</span>
+        <div style="font-size: 18px; font-weight: 900; color: #1f2937">社会資本診断を受ける</div>
+        <p style="font-size: 15px; color: #4b5563">信用と認知の2軸で、いまの自分の状態を4つのタイプで確かめる。無料です。</p>
       </a>
       <a href="https://docs.google.com/forms/d/1S3_cm2s7mpyWUhbETMOXB0mFviy6YMdmMqwpA9AST_c/viewform" target="_blank" rel="noopener noreferrer" class="step-card" style="flex: 1 1 280px; background: #E2F2EF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
         <span style="display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: #5FAFA2; color: #ffffff; align-items: center; justify-content: center; font-weight: 900">3</span>
