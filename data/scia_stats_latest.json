@@ -1,0 +1,800 @@
+{
+  "schemaVersion": "1.1",
+  "organization": "セカンドキャリア・インキュベーション協会（SCIA）",
+  "generatedAt": "2026-12-18T20:42:34+09:00",
+  "charts": {
+    "wageCliff": {
+      "id": "wage_cliff",
+      "title": "50代〜60代「役職定年・再雇用による賃金の崖」",
+      "subtitle": "企業規模別・年齢階級別の給与推移（所定内給与額／賞与込み推定年収）",
+      "source": {
+        "survey": "令和5年（2023年）賃金構造基本統計調査",
+        "ministry": "厚生労働省",
+        "estatTableIds": [
+          "0003425893",
+          "0003426253"
+        ],
+        "scope": "一般労働者・産業計・男女計・学歴計・民営事業所"
+      },
+      "seriesLabels": {
+        "large": "大企業（1,000人以上）",
+        "medium": "中企業（100〜999人）",
+        "small": "小企業（10〜99人）"
+      },
+      "units": {
+        "monthly": "千円／月",
+        "annual": "万円／年",
+        "bonus": "千円／年"
+      },
+      "highlightZone": {
+        "from": "50〜54歳",
+        "to": "60〜64歳",
+        "label": "役職定年・名刺定年〜再雇用ゾーン"
+      },
+      "monthlySeries": [
+        {
+          "ageGroup": "25〜29歳",
+          "ageShort": "25〜29",
+          "large": 270.8,
+          "medium": 253.4,
+          "small": 245.6
+        },
+        {
+          "ageGroup": "30〜34歳",
+          "ageShort": "30〜34",
+          "large": 307.3,
+          "medium": 277.6,
+          "small": 269.0
+        },
+        {
+          "ageGroup": "35〜39歳",
+          "ageShort": "35〜39",
+          "large": 342.2,
+          "medium": 305.8,
+          "small": 291.0
+        },
+        {
+          "ageGroup": "40〜44歳",
+          "ageShort": "40〜44",
+          "large": 373.4,
+          "medium": 331.6,
+          "small": 306.6
+        },
+        {
+          "ageGroup": "45〜49歳",
+          "ageShort": "45〜49",
+          "large": 392.7,
+          "medium": 350.3,
+          "small": 322.0
+        },
+        {
+          "ageGroup": "50〜54歳",
+          "ageShort": "50〜54",
+          "large": 417.4,
+          "medium": 361.1,
+          "small": 330.0
+        },
+        {
+          "ageGroup": "55〜59歳",
+          "ageShort": "55〜59",
+          "large": 429.3,
+          "medium": 367.5,
+          "small": 326.4
+        },
+        {
+          "ageGroup": "60〜64歳",
+          "ageShort": "60〜64",
+          "large": 313.8,
+          "medium": 305.9,
+          "small": 298.8
+        },
+        {
+          "ageGroup": "65〜69歳",
+          "ageShort": "65〜69",
+          "large": 277.0,
+          "medium": 271.3,
+          "small": 265.1
+        }
+      ],
+      "annualSeries": [
+        {
+          "ageGroup": "25〜29歳",
+          "ageShort": "25〜29",
+          "large": 452.4,
+          "medium": 406.5,
+          "small": 364.6
+        },
+        {
+          "ageGroup": "30〜34歳",
+          "ageShort": "30〜34",
+          "large": 521.8,
+          "medium": 450.0,
+          "small": 404.1
+        },
+        {
+          "ageGroup": "35〜39歳",
+          "ageShort": "35〜39",
+          "large": 583.4,
+          "medium": 497.7,
+          "small": 440.9
+        },
+        {
+          "ageGroup": "40〜44歳",
+          "ageShort": "40〜44",
+          "large": 629.0,
+          "medium": 537.4,
+          "small": 463.4
+        },
+        {
+          "ageGroup": "45〜49歳",
+          "ageShort": "45〜49",
+          "large": 663.0,
+          "medium": 566.8,
+          "small": 488.3
+        },
+        {
+          "ageGroup": "50〜54歳",
+          "ageShort": "50〜54",
+          "large": 707.9,
+          "medium": 580.2,
+          "small": 496.2
+        },
+        {
+          "ageGroup": "55〜59歳",
+          "ageShort": "55〜59",
+          "large": 728.9,
+          "medium": 586.7,
+          "small": 485.3
+        },
+        {
+          "ageGroup": "60〜64歳",
+          "ageShort": "60〜64",
+          "large": 498.4,
+          "medium": 459.9,
+          "small": 430.2
+        },
+        {
+          "ageGroup": "65〜69歳",
+          "ageShort": "65〜69",
+          "large": 389.6,
+          "medium": 380.4,
+          "small": 369.8
+        }
+      ],
+      "bonusSeries": [
+        {
+          "ageGroup": "25〜29歳",
+          "ageShort": "25〜29",
+          "large": 772.8,
+          "medium": 675.2,
+          "small": 470.6
+        },
+        {
+          "ageGroup": "30〜34歳",
+          "ageShort": "30〜34",
+          "large": 996.1,
+          "medium": 792.2,
+          "small": 557.0
+        },
+        {
+          "ageGroup": "35〜39歳",
+          "ageShort": "35〜39",
+          "large": 1191.9,
+          "medium": 912.6,
+          "small": 640.3
+        },
+        {
+          "ageGroup": "40〜44歳",
+          "ageShort": "40〜44",
+          "large": 1331.1,
+          "medium": 1017.8,
+          "small": 690.4
+        },
+        {
+          "ageGroup": "45〜49歳",
+          "ageShort": "45〜49",
+          "large": 1458.0,
+          "medium": 1115.3,
+          "small": 756.1
+        },
+        {
+          "ageGroup": "50〜54歳",
+          "ageShort": "50〜54",
+          "large": 1641.6,
+          "medium": 1151.2,
+          "small": 742.8
+        },
+        {
+          "ageGroup": "55〜59歳",
+          "ageShort": "55〜59",
+          "large": 1750.1,
+          "medium": 1153.8,
+          "small": 687.9
+        },
+        {
+          "ageGroup": "60〜64歳",
+          "ageShort": "60〜64",
+          "large": 964.9,
+          "medium": 707.5,
+          "small": 522.1
+        },
+        {
+          "ageGroup": "65〜69歳",
+          "ageShort": "65〜69",
+          "large": 378.0,
+          "medium": 359.2,
+          "small": 356.1
+        }
+      ],
+      "highlights": {
+        "large": {
+          "label": "大企業（1,000人以上）",
+          "monthlyPeakAge": "55〜59歳",
+          "monthlyPeakKYen": 429.3,
+          "monthly60to64KYen": 313.8,
+          "monthlyDiffKYen": -115.5,
+          "monthlyDiffPct": -26.9,
+          "annualPeakAge": "55〜59歳",
+          "annualPeakManYen": 728.9,
+          "annual60to64ManYen": 498.4,
+          "annualDiffManYen": -230.6,
+          "annualDiffPct": -31.6
+        },
+        "medium": {
+          "label": "中企業（100〜999人）",
+          "monthlyPeakAge": "55〜59歳",
+          "monthlyPeakKYen": 367.5,
+          "monthly60to64KYen": 305.9,
+          "monthlyDiffKYen": -61.6,
+          "monthlyDiffPct": -16.8,
+          "annualPeakAge": "55〜59歳",
+          "annualPeakManYen": 586.7,
+          "annual60to64ManYen": 459.9,
+          "annualDiffManYen": -126.8,
+          "annualDiffPct": -21.6
+        },
+        "small": {
+          "label": "小企業（10〜99人）",
+          "monthlyPeakAge": "50〜54歳",
+          "monthlyPeakKYen": 330.0,
+          "monthly60to64KYen": 298.8,
+          "monthlyDiffKYen": -31.2,
+          "monthlyDiffPct": -9.5,
+          "annualPeakAge": "50〜54歳",
+          "annualPeakManYen": 496.2,
+          "annual60to64ManYen": 430.2,
+          "annualDiffManYen": -66.0,
+          "annualDiffPct": -13.3
+        }
+      },
+      "roleHighlightsLargeEnterprise": [
+        {
+          "role": "部長級",
+          "age55to59KYen": 758.4,
+          "age60to64KYen": 764.4,
+          "diffKYen": 6.0,
+          "diffPct": 0.8
+        },
+        {
+          "role": "課長級",
+          "age55to59KYen": 622.8,
+          "age60to64KYen": 542.0,
+          "diffKYen": -80.8,
+          "diffPct": -13.0
+        },
+        {
+          "role": "係長級",
+          "age55to59KYen": 449.7,
+          "age60to64KYen": 422.1,
+          "diffKYen": -27.6,
+          "diffPct": -6.1
+        },
+        {
+          "role": "非役職",
+          "age55to59KYen": 376.8,
+          "age60to64KYen": 327.4,
+          "diffKYen": -49.4,
+          "diffPct": -13.1
+        }
+      ]
+    },
+    "careerActionGap": {
+      "id": "career_action_gap",
+      "title": "50代の副業・転職・起業「希望 vs 行動」ギャップ",
+      "subtitle": "やりたい気持ち（希望率）と実際の行動（求職・準備活動率）の乖離",
+      "source": {
+        "survey": "令和4年（2022年10月）就業構造基本調査",
+        "ministry": "総務省統計局",
+        "estatTableIds": [
+          "0004008218",
+          "0004008232",
+          "0004008201"
+        ],
+        "scope": "全国・男女計・有業者ベース"
+      },
+      "summary50s": [
+        {
+          "category": "転職（別企業等への移動）",
+          "totalWorkers": 14761300,
+          "desireCount": 1194900,
+          "actionCount": 472100,
+          "desireRatePct": 8.09,
+          "actionRatePct": 3.2,
+          "gapPt": 4.89,
+          "actionConversionPct": 39.5,
+          "inactionSharePct": 60.5
+        },
+        {
+          "category": "副業・追加就業",
+          "totalWorkers": 14761300,
+          "desireCount": 895600,
+          "actionCount": 303400,
+          "desireRatePct": 6.07,
+          "actionRatePct": 2.06,
+          "gapPt": 4.01,
+          "actionConversionPct": 33.9,
+          "inactionSharePct": 66.1
+        },
+        {
+          "category": "起業・独立（自分で事業）",
+          "totalWorkers": 14761300,
+          "desireCount": 101500,
+          "actionCount": 48600,
+          "desireRatePct": 0.69,
+          "actionRatePct": 0.33,
+          "gapPt": 0.36,
+          "actionConversionPct": 47.9,
+          "inactionSharePct": 52.1
+        }
+      ],
+      "trendByAge": [
+        {
+          "ageGroup": "40〜44歳",
+          "ageShort": "40〜44",
+          "actualSidejobRatePct": 4.51,
+          "jobChangeDesirePct": 10.33,
+          "jobChangeActionPct": 4.42,
+          "jobChangeGapPt": 5.91,
+          "sideJobDesirePct": 8.75,
+          "sideJobActionPct": 2.76,
+          "sideJobGapPt": 5.99,
+          "entrepreneurDesirePct": 0.93,
+          "entrepreneurActionPct": 0.47,
+          "entrepreneurGapPt": 0.46
+        },
+        {
+          "ageGroup": "45〜49歳",
+          "ageShort": "45〜49",
+          "actualSidejobRatePct": 4.53,
+          "jobChangeDesirePct": 9.17,
+          "jobChangeActionPct": 3.73,
+          "jobChangeGapPt": 5.44,
+          "sideJobDesirePct": 7.47,
+          "sideJobActionPct": 2.29,
+          "sideJobGapPt": 5.18,
+          "entrepreneurDesirePct": 0.77,
+          "entrepreneurActionPct": 0.39,
+          "entrepreneurGapPt": 0.38
+        },
+        {
+          "ageGroup": "50〜54歳",
+          "ageShort": "50〜54",
+          "actualSidejobRatePct": 4.77,
+          "jobChangeDesirePct": 8.65,
+          "jobChangeActionPct": 3.39,
+          "jobChangeGapPt": 5.26,
+          "sideJobDesirePct": 6.52,
+          "sideJobActionPct": 2.1,
+          "sideJobGapPt": 4.42,
+          "entrepreneurDesirePct": 0.72,
+          "entrepreneurActionPct": 0.37,
+          "entrepreneurGapPt": 0.35
+        },
+        {
+          "ageGroup": "55〜59歳",
+          "ageShort": "55〜59",
+          "actualSidejobRatePct": 5.23,
+          "jobChangeDesirePct": 7.43,
+          "jobChangeActionPct": 2.96,
+          "jobChangeGapPt": 4.47,
+          "sideJobDesirePct": 5.52,
+          "sideJobActionPct": 2.0,
+          "sideJobGapPt": 3.52,
+          "entrepreneurDesirePct": 0.65,
+          "entrepreneurActionPct": 0.28,
+          "entrepreneurGapPt": 0.37
+        },
+        {
+          "ageGroup": "60〜64歳",
+          "ageShort": "60〜64",
+          "actualSidejobRatePct": 6.12,
+          "jobChangeDesirePct": 5.48,
+          "jobChangeActionPct": 1.97,
+          "jobChangeGapPt": 3.51,
+          "sideJobDesirePct": 4.18,
+          "sideJobActionPct": 1.41,
+          "sideJobGapPt": 2.77,
+          "entrepreneurDesirePct": 0.33,
+          "entrepreneurActionPct": 0.16,
+          "entrepreneurGapPt": 0.17
+        }
+      ],
+      "actualSidejobByAge": [
+        {
+          "ageGroup": "30〜34歳",
+          "actualSidejobRatePct": 3.61
+        },
+        {
+          "ageGroup": "35〜39歳",
+          "actualSidejobRatePct": 4.1
+        },
+        {
+          "ageGroup": "40〜44歳",
+          "actualSidejobRatePct": 4.51
+        },
+        {
+          "ageGroup": "45〜49歳",
+          "actualSidejobRatePct": 4.53
+        },
+        {
+          "ageGroup": "50〜54歳",
+          "actualSidejobRatePct": 4.77
+        },
+        {
+          "ageGroup": "55〜59歳",
+          "actualSidejobRatePct": 5.23
+        },
+        {
+          "ageGroup": "60〜64歳",
+          "actualSidejobRatePct": 6.12
+        },
+        {
+          "ageGroup": "65〜69歳",
+          "actualSidejobRatePct": 7.57
+        }
+      ]
+    },
+    "reskillingVsSocialCapital": {
+      "id": "reskilling_vs_social_capital",
+      "title": "「人的資本 → 社会資本」50代の学び直しと地域・社会活動",
+      "subtitle": "年代別の学習・自己啓発（人的資本）vs ボランティア・地域社会活動（社会資本）行動者率",
+      "source": {
+        "survey": "令和3年（2021年）社会生活基本調査",
+        "ministry": "総務省統計局",
+        "estatTableIds": [
+          "0003454963",
+          "0003455561"
+        ],
+        "scope": "全国・男女計"
+      },
+      "seriesByAge": [
+        {
+          "ageGroup": "25〜29歳",
+          "ageShort": "25〜29",
+          "studyTotalPct": 49.6,
+          "studyForCurrentJobPct": 22.3,
+          "studyForNewJobPct": 8.2,
+          "studyBusinessPct": 28.5,
+          "studyItPcPct": 22.5,
+          "studyEnglishPct": 15.4,
+          "volunteerTotalPct": 10.1,
+          "volunteerOrgPct": 4.6
+        },
+        {
+          "ageGroup": "30〜34歳",
+          "ageShort": "30〜34",
+          "studyTotalPct": 47.3,
+          "studyForCurrentJobPct": 22.9,
+          "studyForNewJobPct": 4.9,
+          "studyBusinessPct": 26.3,
+          "studyItPcPct": 20.6,
+          "studyEnglishPct": 13.0,
+          "volunteerTotalPct": 12.4,
+          "volunteerOrgPct": 6.9
+        },
+        {
+          "ageGroup": "35〜39歳",
+          "ageShort": "35〜39",
+          "studyTotalPct": 45.4,
+          "studyForCurrentJobPct": 23.1,
+          "studyForNewJobPct": 4.4,
+          "studyBusinessPct": 25.6,
+          "studyItPcPct": 18.3,
+          "studyEnglishPct": 12.9,
+          "volunteerTotalPct": 17.7,
+          "volunteerOrgPct": 10.6
+        },
+        {
+          "ageGroup": "40〜44歳",
+          "ageShort": "40〜44",
+          "studyTotalPct": 39.9,
+          "studyForCurrentJobPct": 20.1,
+          "studyForNewJobPct": 3.5,
+          "studyBusinessPct": 22.5,
+          "studyItPcPct": 16.7,
+          "studyEnglishPct": 10.8,
+          "volunteerTotalPct": 21.1,
+          "volunteerOrgPct": 14.9
+        },
+        {
+          "ageGroup": "45〜49歳",
+          "ageShort": "45〜49",
+          "studyTotalPct": 38.1,
+          "studyForCurrentJobPct": 19.5,
+          "studyForNewJobPct": 2.6,
+          "studyBusinessPct": 21.5,
+          "studyItPcPct": 15.5,
+          "studyEnglishPct": 10.1,
+          "volunteerTotalPct": 20.3,
+          "volunteerOrgPct": 13.9
+        },
+        {
+          "ageGroup": "50〜54歳",
+          "ageShort": "50〜54",
+          "studyTotalPct": 38.8,
+          "studyForCurrentJobPct": 18.9,
+          "studyForNewJobPct": 2.9,
+          "studyBusinessPct": 22.1,
+          "studyItPcPct": 16.0,
+          "studyEnglishPct": 10.1,
+          "volunteerTotalPct": 18.8,
+          "volunteerOrgPct": 13.0
+        },
+        {
+          "ageGroup": "55〜59歳",
+          "ageShort": "55〜59",
+          "studyTotalPct": 39.0,
+          "studyForCurrentJobPct": 18.2,
+          "studyForNewJobPct": 2.5,
+          "studyBusinessPct": 22.0,
+          "studyItPcPct": 17.4,
+          "studyEnglishPct": 10.0,
+          "volunteerTotalPct": 20.6,
+          "volunteerOrgPct": 14.2
+        },
+        {
+          "ageGroup": "60〜64歳",
+          "ageShort": "60〜64",
+          "studyTotalPct": 36.7,
+          "studyForCurrentJobPct": 14.3,
+          "studyForNewJobPct": 1.7,
+          "studyBusinessPct": 19.5,
+          "studyItPcPct": 16.9,
+          "studyEnglishPct": 8.2,
+          "volunteerTotalPct": 21.7,
+          "volunteerOrgPct": 15.6
+        },
+        {
+          "ageGroup": "65〜69歳",
+          "ageShort": "65〜69",
+          "studyTotalPct": 35.3,
+          "studyForCurrentJobPct": 8.8,
+          "studyForNewJobPct": 1.3,
+          "studyBusinessPct": 15.8,
+          "studyItPcPct": 14.5,
+          "studyEnglishPct": 6.4,
+          "volunteerTotalPct": 23.4,
+          "volunteerOrgPct": 17.2
+        },
+        {
+          "ageGroup": "70〜74歳",
+          "ageShort": "70〜74",
+          "studyTotalPct": 31.6,
+          "studyForCurrentJobPct": 6.1,
+          "studyForNewJobPct": 0.4,
+          "studyBusinessPct": 13.3,
+          "studyItPcPct": 12.4,
+          "studyEnglishPct": 5.0,
+          "volunteerTotalPct": 23.0,
+          "volunteerOrgPct": 17.7
+        }
+      ]
+    },
+    "seniorLaborTrend": {
+      "id": "senior_labor_trend",
+      "title": "50代・60代の就業率＆非正規比率の時系列推移",
+      "subtitle": "定年延長・シニア就業拡大と60歳で起きる「非正規の壁」の定点観測",
+      "source": {
+        "survey": "労働力調査（年平均・長期時系列）",
+        "ministry": "総務省統計局",
+        "estatTableIds": [
+          "0003009696",
+          "0003212539"
+        ],
+        "scope": "全国・男女計・年平均"
+      },
+      "seriesLabels": {
+        "age50to54": "50〜54歳",
+        "age55to59": "55〜59歳",
+        "age60to64": "60〜64歳",
+        "age65plus": "65歳以上"
+      },
+      "employmentRateSeries": [
+        {
+          "year": 2007,
+          "age50to54": 80.9,
+          "age55to59": 74.5,
+          "age60to64": 55.5,
+          "age65plus": 19.7
+        },
+        {
+          "year": 2008,
+          "age50to54": 81.3,
+          "age55to59": 74.5,
+          "age60to64": 57.2,
+          "age65plus": 19.7
+        },
+        {
+          "year": 2009,
+          "age50to54": 80.9,
+          "age55to59": 74.2,
+          "age60to64": 57.0,
+          "age65plus": 19.6
+        },
+        {
+          "year": 2010,
+          "age50to54": 81.2,
+          "age55to59": 74.5,
+          "age60to64": 57.1,
+          "age65plus": 19.4
+        },
+        {
+          "year": 2012,
+          "age50to54": 81.3,
+          "age55to59": 75.4,
+          "age60to64": 57.7,
+          "age65plus": 19.5
+        },
+        {
+          "year": 2013,
+          "age50to54": 82.4,
+          "age55to59": 76.8,
+          "age60to64": 58.9,
+          "age65plus": 20.1
+        },
+        {
+          "year": 2014,
+          "age50to54": 82.9,
+          "age55to59": 78.1,
+          "age60to64": 60.7,
+          "age65plus": 20.8
+        },
+        {
+          "year": 2015,
+          "age50to54": 83.4,
+          "age55to59": 78.7,
+          "age60to64": 62.2,
+          "age65plus": 21.7
+        },
+        {
+          "year": 2016,
+          "age50to54": 84.0,
+          "age55to59": 79.9,
+          "age60to64": 63.6,
+          "age65plus": 22.3
+        },
+        {
+          "year": 2017,
+          "age50to54": 84.5,
+          "age55to59": 81.0,
+          "age60to64": 66.2,
+          "age65plus": 23.0
+        },
+        {
+          "year": 2018,
+          "age50to54": 85.4,
+          "age55to59": 81.7,
+          "age60to64": 68.8,
+          "age65plus": 24.3
+        },
+        {
+          "year": 2019,
+          "age50to54": 85.9,
+          "age55to59": 82.3,
+          "age60to64": 70.3,
+          "age65plus": 24.9
+        },
+        {
+          "year": 2020,
+          "age50to54": 85.6,
+          "age55to59": 82.2,
+          "age60to64": 71.0,
+          "age65plus": 25.1
+        },
+        {
+          "year": 2021,
+          "age50to54": 85.4,
+          "age55to59": 82.1,
+          "age60to64": 71.5,
+          "age65plus": 25.1
+        },
+        {
+          "year": 2022,
+          "age50to54": 85.7,
+          "age55to59": 82.8,
+          "age60to64": 73.0,
+          "age65plus": 25.2
+        },
+        {
+          "year": 2023,
+          "age50to54": 85.9,
+          "age55to59": 83.1,
+          "age60to64": 74.0,
+          "age65plus": 25.2
+        },
+        {
+          "year": 2024,
+          "age50to54": 86.3,
+          "age55to59": 83.4,
+          "age60to64": 74.3,
+          "age65plus": 25.7
+        },
+        {
+          "year": 2025,
+          "age50to54": 87.0,
+          "age55to59": 83.9,
+          "age60to64": 74.9,
+          "age65plus": 26.0
+        }
+      ],
+      "nonregularRatioSeries": [
+        {
+          "year": 2018,
+          "age50to54": 32.6,
+          "age55to59": 34.7,
+          "age60to64": 62.4,
+          "age65plus": 76.1
+        },
+        {
+          "year": 2019,
+          "age50to54": 32.8,
+          "age55to59": 34.4,
+          "age60to64": 62.0,
+          "age65plus": 77.3
+        },
+        {
+          "year": 2020,
+          "age50to54": 32.2,
+          "age55to59": 33.9,
+          "age60to64": 59.6,
+          "age65plus": 76.4
+        },
+        {
+          "year": 2021,
+          "age50to54": 31.8,
+          "age55to59": 33.5,
+          "age60to64": 58.8,
+          "age65plus": 76.0
+        },
+        {
+          "year": 2022,
+          "age50to54": 31.6,
+          "age55to59": 33.8,
+          "age60to64": 58.5,
+          "age65plus": 76.6
+        },
+        {
+          "year": 2023,
+          "age50to54": 31.3,
+          "age55to59": 33.7,
+          "age60to64": 57.8,
+          "age65plus": 76.8
+        },
+        {
+          "year": 2024,
+          "age50to54": 30.8,
+          "age55to59": 33.2,
+          "age60to64": 56.2,
+          "age65plus": 76.9
+        },
+        {
+          "year": 2025,
+          "age50to54": 30.2,
+          "age55to59": 33.1,
+          "age60to64": 54.9,
+          "age65plus": 76.1
+        }
+      ]
+    }
+  }
+}

@@ -38,11 +38,17 @@
   <!-- コラム一覧 -->
   <url>
     <loc>https://scia.jp/column/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <!-- 各コラム記事（新しい順） -->
+  <url>
+    <loc>https://scia.jp/column/kouteki-data-50dai/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://scia.jp/column/liminality/</loc>
     <lastmod>2026-10-02</lastmod>
