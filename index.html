@@ -11,7 +11,7 @@
       1/27〜      ：data-phase="seminar-done tv-done"
   /media/index.html にも同じ data-phase があります（そちらは tv-done のみ使用）。
 -->
-<html lang="ja" data-phase="">
+<html lang="ja" data-phase="seminar">
 <head>
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5QRPEYJJ65"></script>
@@ -315,7 +315,7 @@
 </header>
 
 <!-- 【B】1/26セミナー案内カード（data-phase に seminar で表示） -->
-<div class="ph-seminar" style="background: #fff5f3; padding: 24px 20px">
+<div class="ph-seminar" id="seminar" style="background: #fff5f3; padding: 24px 20px; scroll-margin-top: 72px">
   <div style="max-width: 860px; margin: 0 auto">
     <div class="ph-seminar card-lg" style="background: #ffffff; border: 2px solid #E27D6B; border-radius: 24px; padding: 28px 32px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 8px 32px rgba(226,125,107,0.12)">
       <div style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; color: #E27D6B">無料オンラインセミナー｜1月26日（火）19:30〜20:30</div>
@@ -331,8 +331,11 @@
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 4px">
         <a href="https://forms.cloud.microsoft/r/vZ6Bnb5uDa" target="_blank" rel="noopener noreferrer" class="btn btn-salmon">無料セミナーに申し込む</a>
       </div>
-      <a href="/seminar/0126-annai.pdf" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 700">案内資料（PDF）</a>
-      <p style="font-size: 13px; color: #4b5563">※申込フォームの「最初にどちらでお知りになりましたか」は、放送をご覧になった方は「テレビ・新聞などの報道」を、それ以外の方は「SCIAのホームページ」をお選びください。</p>
+      <a href="/seminar/0126-annai.pdf" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 16px; font-size: 15px; font-weight: 700; margin-top: 4px">
+        <img src="/image/seminar-0126.jpg" alt="1月26日 無料オンラインセミナーのチラシ" width="140" height="198" loading="lazy" decoding="async" style="width: 140px; height: auto; flex-shrink: 0; margin: 0; border: 1px solid #e5e7eb; border-radius: 6px; box-shadow: 0 2px 12px rgba(0,0,0,0.08)">
+        <span>チラシを見る（PDF）</span>
+      </a>
+      <p class="ph-tv-done" style="font-size: 13px; color: #4b5563">※申込フォームの「最初にどちらでお知りになりましたか」は、放送をご覧になった方は「テレビ・新聞などの報道」を、それ以外の方は「SCIAのホームページ」をお選びください。</p>
       <p style="font-size: 14px; color: #4b5563">次回のお知らせはPeatixでお届けします（<a href="https://scia.peatix.com/" target="_blank" rel="noopener noreferrer">https://scia.peatix.com/</a>）</p>
     </div>
   </div>
@@ -705,6 +708,14 @@
     <ul class="news-list" id="newsList">
 
         <li class="news-item">
+            <a href="https://scia.jp/#seminar" class="news-link">
+                <span class="news-date">2026.12.25</span>
+                <span class="news-label label-event">セミナー</span>
+                <span class="news-title">1月26日（火）無料オンラインセミナー「管理職300人調査から見えた50代の『社外接点』とこれからの働き方」申込受付中</span>
+            </a>
+        </li>
+
+        <li class="news-item">
             <a href="https://scia.jp/first/" class="news-link">
                 <span class="news-date">2026.11.06</span>
                 <span class="news-label label-info">お知らせ</span>
@@ -938,8 +949,11 @@
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 4px">
         <a href="https://forms.cloud.microsoft/r/vZ6Bnb5uDa" target="_blank" rel="noopener noreferrer" class="btn btn-salmon">無料セミナーに申し込む</a>
       </div>
-      <a href="/seminar/0126-annai.pdf" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 700">案内資料（PDF）</a>
-      <p style="font-size: 13px; color: #4b5563">※申込フォームの「最初にどちらでお知りになりましたか」は、放送をご覧になった方は「テレビ・新聞などの報道」を、それ以外の方は「SCIAのホームページ」をお選びください。</p>
+      <a href="/seminar/0126-annai.pdf" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 16px; font-size: 15px; font-weight: 700; margin-top: 4px">
+        <img src="/image/seminar-0126.jpg" alt="1月26日 無料オンラインセミナーのチラシ" width="140" height="198" loading="lazy" decoding="async" style="width: 140px; height: auto; flex-shrink: 0; margin: 0; border: 1px solid #e5e7eb; border-radius: 6px; box-shadow: 0 2px 12px rgba(0,0,0,0.08)">
+        <span>チラシを見る（PDF）</span>
+      </a>
+      <p class="ph-tv-done" style="font-size: 13px; color: #4b5563">※申込フォームの「最初にどちらでお知りになりましたか」は、放送をご覧になった方は「テレビ・新聞などの報道」を、それ以外の方は「SCIAのホームページ」をお選びください。</p>
       <p style="font-size: 14px; color: #4b5563">次回のお知らせはPeatixでお届けします（<a href="https://scia.peatix.com/" target="_blank" rel="noopener noreferrer">https://scia.peatix.com/</a>）</p>
     </div>
       <a href="https://scia.jp/scia-shindan.html" class="step-card" style="flex: 1 1 280px; background: #E2F2EF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
